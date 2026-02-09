@@ -1,0 +1,41 @@
+# Auditoria Web & Recon
+requests
+urllib3
+
+# Varredura de Rede (Socket é nativo, Scapy opcional)
+scapy
+
+# Auditoria de Active Directory
+ldap3
+
+# Auditoria de Nuvem
+boto3
+azure-identity
+azure-mgmt-storage
+azure-mgmt-resource
+google-cloud-storage
+google-cloud-resource-manager
+
+# Inteligência & DNS
+dnspython
+
+# Escaneamento de Containers
+docker
+
+# Defesa Global e EDR
+psutil
+wmi
+pywin32
+watchdog
+
+# Análise de Malware
+yara-python
+
+# Utilitários Gerais
+paramiko
+pandas
+fpdf2
+matplotlib
+
+# Criação do Executável
+pyinstaller

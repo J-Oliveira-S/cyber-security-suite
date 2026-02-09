@@ -1,0 +1,35 @@
+# --- Python Padrão ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# --- PyInstaller (Gerados automaticamente, NÃO suba isso) ---
+build/
+dist/
+*.spec
+
+# --- Arquivos de Ambiente e Segredos ---
+.env
+.env.local
+secrets.yaml
+
+# --- Logs e Relatórios (CRÍTICO PARA SECURITY) ---
+# Ignora o conteúdo da pasta reports, mas mantém a pasta vazia
+reports/*
+!reports/.gitkeep
+*.log
+*.csv
+*.json
+
+# --- IDE ---
+.vscode/
+.idea/
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db
+
+# Documentação Interna
+Defesa_manual.txt
